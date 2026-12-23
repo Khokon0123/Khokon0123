@@ -3278,8 +3278,8 @@
     </rect>
 
     <rect x="674" y="72" width="11" height="11" rx="2" ry="2"
-          fill="#006d32" opacity="0">
-      <title>5 contributions on 2026-11-12</title>
+          fill="#26a641" opacity="0">
+      <title>9 contributions on 2026-11-12</title>
       <animate attributeName="opacity" from="0" to="1"
                begin="0.3s" dur="0.35s" fill="freeze" />
       <animate attributeName="y" from="72" to="80"
@@ -3308,8 +3308,8 @@
     </rect>
 
     <rect x="688" y="16" width="11" height="11" rx="2" ry="2"
-          fill="#0e4429" opacity="0">
-      <title>2 contributions on 2026-11-15</title>
+          fill="#006d32" opacity="0">
+      <title>3 contributions on 2026-11-15</title>
       <animate attributeName="opacity" from="0" to="1"
                begin="0.282s" dur="0.35s" fill="freeze" />
       <animate attributeName="y" from="16" to="24"
@@ -3339,7 +3339,7 @@
 
     <rect x="688" y="58" width="11" height="11" rx="2" ry="2"
           fill="#006d32" opacity="0">
-      <title>3 contributions on 2026-11-18</title>
+      <title>4 contributions on 2026-11-18</title>
       <animate attributeName="opacity" from="0" to="1"
                begin="0.3s" dur="0.35s" fill="freeze" />
       <animate attributeName="y" from="58" to="66"
@@ -3358,8 +3358,8 @@
     </rect>
 
     <rect x="688" y="86" width="11" height="11" rx="2" ry="2"
-          fill="#006d32" opacity="0">
-      <title>4 contributions on 2026-11-20</title>
+          fill="#39d353" opacity="0">
+      <title>24 contributions on 2026-11-20</title>
       <animate attributeName="opacity" from="0" to="1"
                begin="0.312s" dur="0.35s" fill="freeze" />
       <animate attributeName="y" from="86" to="94"
@@ -3369,7 +3369,7 @@
 
     <rect x="688" y="100" width="11" height="11" rx="2" ry="2"
           fill="#39d353" opacity="0">
-      <title>11 contributions on 2026-11-21</title>
+      <title>27 contributions on 2026-11-21</title>
       <animate attributeName="opacity" from="0" to="1"
                begin="0.318s" dur="0.35s" fill="freeze" />
       <animate attributeName="y" from="100" to="108"
@@ -3378,8 +3378,8 @@
     </rect>
 
     <rect x="702" y="16" width="11" height="11" rx="2" ry="2"
-          fill="#006d32" opacity="0">
-      <title>4 contributions on 2026-11-22</title>
+          fill="#26a641" opacity="0">
+      <title>6 contributions on 2026-11-22</title>
       <animate attributeName="opacity" from="0" to="1"
                begin="0.288s" dur="0.35s" fill="freeze" />
       <animate attributeName="y" from="16" to="24"
@@ -3638,8 +3638,8 @@
     </rect>
 
     <rect x="744" y="86" width="11" height="11" rx="2" ry="2"
-          fill="#006d32" opacity="0">
-      <title>4 contributions on 2026-12-18</title>
+          fill="#39d353" opacity="0">
+      <title>23 contributions on 2026-12-18</title>
       <animate attributeName="opacity" from="0" to="1"
                begin="0.336s" dur="0.35s" fill="freeze" />
       <animate attributeName="y" from="86" to="94"
@@ -3648,8 +3648,8 @@
     </rect>
 
     <rect x="744" y="100" width="11" height="11" rx="2" ry="2"
-          fill="#006d32" opacity="0">
-      <title>3 contributions on 2026-12-19</title>
+          fill="#39d353" opacity="0">
+      <title>41 contributions on 2026-12-19</title>
       <animate attributeName="opacity" from="0" to="1"
                begin="0.342s" dur="0.35s" fill="freeze" />
       <animate attributeName="y" from="100" to="108"
@@ -3678,12 +3678,22 @@
     </rect>
 
     <rect x="758" y="44" width="11" height="11" rx="2" ry="2"
-          fill="#0e4429" opacity="0">
-      <title>1 contributions on 2026-12-22</title>
+          fill="#39d353" opacity="0">
+      <title>25 contributions on 2026-12-22</title>
       <animate attributeName="opacity" from="0" to="1"
                begin="0.324s" dur="0.35s" fill="freeze" />
       <animate attributeName="y" from="44" to="52"
                begin="0.324s" dur="0.35s" fill="freeze"
+               calcMode="spline" keySplines="0.2 0 0.2 1" />
+    </rect>
+
+    <rect x="758" y="58" width="11" height="11" rx="2" ry="2"
+          fill="#26a641" opacity="0">
+      <title>9 contributions on 2026-12-23</title>
+      <animate attributeName="opacity" from="0" to="1"
+               begin="0.33s" dur="0.35s" fill="freeze" />
+      <animate attributeName="y" from="58" to="66"
+               begin="0.33s" dur="0.35s" fill="freeze"
                calcMode="spline" keySplines="0.2 0 0.2 1" />
     </rect>
   </g>
@@ -3694,5 +3704,5 @@
 <rect x="680" y="136" width="10" height="10" rx="2" fill="#26a641" />
 <rect x="696" y="136" width="10" height="10" rx="2" fill="#39d353" />
 <text x="716" y="145" font-family="'JetBrains Mono',monospace" font-size="9" fill="#7d8590">More</text></g>
-  <text x="30" y="145" font-family="'JetBrains Mono',monospace" font-size="10" fill="#c9d1d9">590 contributions in the last year - current streak 8d - longest 97d</text>
+  <text x="30" y="145" font-family="'JetBrains Mono',monospace" font-size="10" fill="#c9d1d9">724 contributions in the last year - current streak 9d - longest 97d</text>
 </svg>
